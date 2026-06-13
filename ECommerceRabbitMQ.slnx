@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="src/RabbitMQ.Consumer/RabbitMQ.Consumer.csproj" Id="74f464e8-bec5-4a29-9cee-46d8a26a5de2" />
+  <Project Path="src/RabbitMQ.Model/RabbitMQ.Model.csproj" Id="d062dd4b-531c-4dac-b8a2-8e45e234ead3" />
+  <Project Path="src/RabbitMQ.Producer/RabbitMQ.Producer.csproj" Id="9844c8d4-73eb-463a-bf08-ca297352599c" />
+</Solution>
